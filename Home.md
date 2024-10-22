@@ -295,11 +295,7 @@ Resources包的异步加载请求，继承自**AsyncOperation**
 如：    
 同时访问主角的100血量属性，一个要加10一个要扣10，结果一定不是100，只会是90或者110。     
 两个线程访问同一个没有实例化的单例类，此时就会实例化两个该类，因为都触发了类的实例化，哦吼，单例变双例。（bytheway：饿汉模式因为提前实例化，恰好避免了该问题）
-
-#### 3.4 支持Unity线程的插件
-[Unity3dAsyncAwaitUtil][1]  
-
-[1]:https://github.com/modesttree/Unity3dAsyncAwaitUtil.git    
+  
 
 
 ## 输入控制模块
